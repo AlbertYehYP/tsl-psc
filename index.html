@@ -1,58 +1,24 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="zh-Hant">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>TSL 船隊事故追蹤系統</title>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Nunito+Sans:opsz,wght@6..12,400;6..12,600;6..12,700&family=Noto+Sans+TC:wght@400;500;700&display=swap">
-<link rel="stylesheet" href="assets/app.css?v=1.19.0">
-<style>body{margin:0}[hidden]{display:none!important}</style>
-<script>try{var t=localStorage.getItem("tsl-theme");if(t)document.documentElement.setAttribute("data-theme",t)}catch(e){}</script>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><meta name="referrer" content="no-referrer">
+<title>事故與 PSC 系統已搬家 · We have moved</title>
+<script>/* 舊書籤可能帶著存取碼（?k=…）：先從網址列拿掉，也不帶到新網站 */
+if(location.search||location.hash)history.replaceState(null,'',location.pathname);</script>
+<style>
+:root{color-scheme:dark light;--bg:#14171b;--card:#1d2127;--ink:#f2efe9;--mut:#a9a49b;--line:rgba(255,255,255,.14);--ac:#dfc07d;--on:#1b1916}
+@media (prefers-color-scheme:light){:root{--bg:#e9e5dd;--card:#fbf9f5;--ink:#1b1916;--mut:#5f594f;--line:rgba(32,28,22,.16);--ac:#7a5a1e;--on:#fff}}
+*{box-sizing:border-box}body{margin:0;min-height:100vh;display:grid;place-items:center;padding:20px;background:var(--bg);color:var(--ink);font:16px/1.7 "Noto Sans TC","PingFang TC","Microsoft JhengHei",system-ui,sans-serif}
+main{width:min(560px,100%);background:var(--card);border:1px solid var(--line);border-radius:18px;padding:28px}
+small{letter-spacing:.08em;color:var(--mut);font-size:12px}h1{margin:6px 0 2px;font-size:24px;line-height:1.35}h2{margin:0 0 14px;font-size:15px;font-weight:500;color:var(--mut)}p{margin:0 0 12px}p[lang=en]{color:var(--mut);font-size:14px}
+.btn{display:block;margin-top:12px;padding:13px 18px;border-radius:12px;background:var(--ac);color:var(--on);text-decoration:none}.btn b,.btn span{display:block}.btn span{font-size:13px;opacity:.85}.btn.alt{background:none;color:var(--ink);border:1px solid var(--line)}.btn:focus-visible{outline:3px solid var(--ink);outline-offset:2px}
+.f{margin:18px 0 0;padding-top:14px;border-top:1px solid var(--line);font-size:13px;color:var(--mut)}
+</style>
 </head>
-<body>
-<!--APP-->
-<div class="wrap" id="app">
-  <header class="mast">
-    <div>
-      <div class="eyebrow" id="org">德翔海技 TSL MARTEC · Fleet Incident &amp; PSC</div>
-      <h1 id="sysname">TSL 船隊事故追蹤系統</h1>
-      <div class="meta">
-        <span>資料截至 <b id="m-asof" class="num">—</b></span>
-      </div>
-    </div>
-    <div class="mast-right"><div class="userbox" id="userbox"></div><div class="themes" id="themes" aria-label="配色"></div></div>
-  </header>
-  <div id="demo-bar" hidden></div>
-
-  <nav class="sections" role="tablist" aria-label="主要分類" id="sections">
-    <button class="sec" role="tab" type="button" data-sec="inc"><b>事故管理</b><small id="m-inc">—</small></button>
-    <button class="sec" role="tab" type="button" data-sec="psc"><b>PSC 檢查</b><small id="m-psc">—</small></button>
-    <button class="sec admin" role="tab" type="button" data-sec="admin" id="sec-admin" hidden><b>系統管理</b><small>使用者 · 對照表 · 匯入</small></button>
-  </nav>
-  <nav class="tabs" role="tablist" id="tabs"></nav>
-
-  <section class="filters" aria-label="篩選" id="filters">
-    <div class="yrs" id="f-years"></div>
-    <select class="sel" id="f-mgmt" aria-label="管理公司"></select>
-    <select class="sel" id="f-vessel" aria-label="船舶"></select>
-    <select class="sel" id="f-mou" aria-label="MOU 區域"></select>
-    <select class="sel" id="f-country" aria-label="港口國"></select>
-    <select class="sel" id="f-cat" aria-label="缺失類別"></select>
-    <input class="search" id="f-q" type="search" placeholder="搜尋缺失內容、代碼、港口、案件編號…" aria-label="關鍵字">
-    <button class="btn ghost" id="f-clear" type="button">清除篩選</button>
-    <div class="fnote" id="f-note"></div>
-  </section>
-
-  <main id="view"></main>
-</div>
-<div class="tip" id="tip"></div>
-<div class="toast" id="toast" role="status"></div>
-<script src="https://cdn.jsdelivr.net/npm/d3@7.9.0/dist/d3.min.js"></script>
-<script src="config.js"></script>
-<script src="assets/core.js?v=1.19.0"></script>
-<script src="assets/app.js?v=1.19.0"></script>
-<!--/APP-->
-</body>
-</html>
+<body><main>
+<small>T.S. LINES · MARTEC</small>
+<h1>事故與 PSC 系統已搬到新網址</h1><h2 lang="en">The incident and PSC system has moved</h2>
+<p>海技課用同一個 Google 帳號登入，原有紀錄都已移入。</p><p lang="en">MARTEC signs in with the same Google account. All records have been carried over.</p>
+<a class="btn" href="https://tsl-martec-home.vercel.app/psc/" rel="noreferrer"><b>前往事故與 PSC 系統</b><span>Open the incident and PSC system</span></a><a class="btn alt" href="https://tsl-martec-home.vercel.app/psc/manager.html" rel="noreferrer"><b>船管公司入口</b><span>Ship Manager portal</span></a>
+<p class="f">請更新您的書籤。存取碼或登入有問題，請聯絡德翔海技課 mar.tech-supply@tslines.com<br><span lang="en">Please update your bookmark. For an access code or sign-in help, contact T.S. Lines MARTEC at the address above.</span></p>
+</main></body></html>
